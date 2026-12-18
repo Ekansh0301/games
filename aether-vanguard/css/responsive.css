@@ -1,0 +1,35 @@
+/* Responsive Tweaks */
+@media (max-width: 640px) {
+  .controls-grid {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .hud-score-block {
+    gap: 10px;
+  }
+
+  .hud-panel {
+    padding: 8px 11px;
+  }
+
+  .hud-divider {
+    display: none;
+  }
+
+  .sector-pill {
+    padding: 7px 10px;
+    font-size: 0.68rem;
+  }
+
+  .hud-meters {
+    padding: 8px 12px;
+    gap: 10px;
+  }
+
+  .menu-card {
+    padding: 20px 18px;
+    max-height: 92vh;
+    overflow-y: auto;
+  }
+}

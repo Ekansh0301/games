@@ -4,32 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games</title>
-<meta name="description" content="A collection of browser games: 3D starfighter combat, Backrooms horror, and more. Play instantly, no install.">
-<style>
-  :root{color-scheme:dark}
-  *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;background:#0b0d12;color:#e8eaf0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-  header{padding:56px 24px 24px;text-align:center}
-  h1{margin:0 0 8px;font-size:clamp(2rem,6vw,3.2rem);letter-spacing:.02em}
-  header p{margin:0;color:#8b93a7}
-  main{max-width:1000px;margin:0 auto;padding:24px;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
-  a.card{display:block;padding:22px;border:1px solid #232838;border-radius:12px;background:#12151d;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
-  a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:#6c8cff;outline:none}
-  .card h2{margin:0 0 6px;font-size:1.15rem}
-  .card p{margin:0;color:#8b93a7;font-size:.92rem}
-  .tag{display:inline-block;margin-top:12px;font-size:.75rem;color:#6c8cff;text-transform:uppercase;letter-spacing:.08em}
-  footer{text-align:center;padding:32px;color:#5b6275;font-size:.85rem}
-</style>
+<meta name="description" content="Five free browser games: 3D starfighter combat, two Backrooms horror games and two isometric puzzle games. No install, works offline once loaded.">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d12'/%3E%3Cpath d='M9 22l7-14 7 14h-5l-2-4-2 4z' fill='%236c8cff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/hub.css">
 </head>
 <body>
-<header><h1>Games</h1><p>Play in your browser. Desktop with keyboard and mouse works best.</p></header>
-<main>
-  <a class="card" href="aether-vanguard/"><h2>Aether Vanguard 3D</h2><p>Starfighter combat in 3D space.</p><span class="tag">Space shooter</span></a>
-  <a class="card" href="penrose-walker/"><h2>Avengers: Doomsday, Penrose Walker</h2><p>Offline edition.</p><span class="tag">Action</span></a>
-  <a class="card" href="reality-bender/"><h2>Reality Bender: Doom's Labyrinth</h2><p>Bend reality to escape the labyrinth.</p><span class="tag">Maze</span></a>
-  <a class="card" href="backrooms-descent/"><h2>The Backrooms: Descent</h2><p>Go deeper through the levels.</p><span class="tag">Horror</span></a>
-  <a class="card" href="backrooms-level-0/"><h2>The Backrooms: Level 0</h2><p>The Lobby. Find a way out.</p><span class="tag">Horror</span></a>
+<header class="hero">
+  <h1>Games</h1>
+  <p>Five games that run right in your browser. No install, no sign-in.</p>
+</header>
+
+<main class="grid" id="grid">
+  <a class="card" href="aether-vanguard/" style="--accent:#4cc9ff">
+    <span class="tag">3D space combat</span>
+    <h2>Aether Vanguard</h2>
+    <p>Pilot a starfighter through endless sectors. Dodge asteroids, chain combos and survive the swarm.</p>
+    <span class="meta">Keyboard &amp; mouse · Touch</span>
+  </a>
+  <a class="card" href="backrooms-level-0/" style="--accent:#e6d35a">
+    <span class="tag">First-person horror</span>
+    <h2>The Backrooms: Level 0</h2>
+    <p>Restore power to the Lobby, read what the lost left behind, and find the exit before it finds you.</p>
+    <span class="meta">Keyboard &amp; mouse · Touch</span>
+  </a>
+  <a class="card" href="backrooms-descent/" style="--accent:#ff6b5a">
+    <span class="tag">First-person horror</span>
+    <h2>The Backrooms: Descent</h2>
+    <p>Four levels, each worse than the last. Gather what you need, stay quiet and keep going down.</p>
+    <span class="meta">Keyboard &amp; mouse · Touch</span>
+  </a>
+  <a class="card" href="penrose-walker/" style="--accent:#b48cff">
+    <span class="tag">Isometric puzzle</span>
+    <h2>Penrose Walker</h2>
+    <p>Rotate the world until impossible paths line up. Campaign, endless and timed rift modes.</p>
+    <span class="meta">Mouse · Touch · Keyboard</span>
+  </a>
+  <a class="card" href="reality-bender/" style="--accent:#5ae6a6">
+    <span class="tag">Isometric puzzle</span>
+    <h2>Reality Bender</h2>
+    <p>Rotate and flip gravity to bend a 30-level labyrinth. Outwit the Architect, with hints if you get stuck.</p>
+    <span class="meta">Mouse · Touch · Keyboard</span>
+  </a>
 </main>
-<footer>Fan-made games.</footer>
+
+<footer>
+  <p>Original fan-made games. Progress and settings are saved in your browser only.</p>
+</footer>
 </body>
 </html>

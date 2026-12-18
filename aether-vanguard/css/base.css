@@ -1,0 +1,154 @@
+:root {
+  --cyan: #00f0ff;
+  --cyan-dim: rgba(0, 240, 255, 0.25);
+  --blue: #2563eb;
+  --magenta: #ff2e93;
+  --amber: #ffb800;
+  --emerald: #10ff9c;
+  --danger: #ff3b5c;
+  --glass-bg: rgba(7, 13, 28, 0.68);
+  --glass-border: rgba(0, 240, 255, 0.28);
+  --text-main: #eef8ff;
+  --text-muted: #8ea9c4;
+  --font-display: 'Orbitron', 'Eurostile', 'Bank Gothic', 'Agency FB', 'Segoe UI', 'Trebuchet MS', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #020510;
+  color: var(--text-main);
+  font-family: var(--font-body);
+  touch-action: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Full-Viewport 3D Canvas */
+#game-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 1;
+  cursor: crosshair;
+}
+
+/* Screen Vignettes (Damage & Boost) */
+.screen-fx {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  opacity: 0;
+  transition: opacity 0.18s ease-out;
+}
+
+#damage-fx {
+  background: radial-gradient(circle at center, transparent 48%, rgba(255, 35, 70, 0.58) 100%);
+}
+
+#boost-fx {
+  background: radial-gradient(circle at center, transparent 52%, rgba(0, 212, 255, 0.34) 100%);
+}
+
+#shield-fx {
+  background: radial-gradient(circle at center, transparent 58%, rgba(16, 255, 156, 0.28) 100%);
+}
+
+/* Subtle Sci-Fi Scanline Overlay */
+.scanlines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.014) 0px,
+    rgba(255, 255, 255, 0.014) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  opacity: 0.45;
+}
+
+/* Floating 3D-Projected Popups Container */
+#popup-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 12;
+  overflow: hidden;
+}
+
+.score-popup {
+  position: absolute;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 12px currentColor;
+  transform: translate(-50%, -50%);
+  animation: floatUp 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  white-space: nowrap;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -30%) scale(0.75);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -60%) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -155%) scale(0.95);
+  }
+}
+
+/* Quality / motion preferences (set on <html> by the settings module) */
+html[data-quality='low'] .scanlines { display: none; }
+html[data-quality='low'] .hud-panel,
+html[data-quality='low'] .hud-meters,
+html[data-quality='low'] .icon-btn,
+html[data-quality='low'] .menu-card,
+html[data-quality='low'] .sector-pill { backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+html.reduce-motion .scanlines { display: none; }
+html.reduce-motion .score-popup { animation-duration: 0.01ms; animation-delay: 0.7s; opacity: 1; transform: translate(-50%, -50%); }
+html.reduce-motion .sector-dot,
+html.reduce-motion #shield-fill.critical { animation: none; }
+html.reduce-motion .screen-fx { transition-duration: 0.01ms; }
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after { scroll-behavior: auto !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .scanlines { display: none; }
+}

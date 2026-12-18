@@ -1,0 +1,101 @@
+/* =========================
+   MOBILE / TOUCH CONTROLS
+   ========================= */
+#touch-controls {
+  position: fixed;
+  inset: 0;
+  z-index: 16;
+  pointer-events: none;
+  display: none;
+}
+
+#touch-controls.active {
+  display: block;
+}
+
+#joystick-zone {
+  position: fixed;
+  left: 20px;
+  bottom: 84px;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 240, 255, 0.12), rgba(0, 240, 255, 0.03));
+  border: 2px solid rgba(0, 240, 255, 0.35);
+  pointer-events: auto;
+  touch-action: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#joystick-knob {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #8cf8ff, #00b8d9);
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.7);
+  border: 2px solid #ffffff;
+  transform: translate(0px, 0px);
+  transition: transform 0.05s linear;
+}
+
+.touch-action-cluster {
+  position: fixed;
+  right: 18px;
+  bottom: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: auto;
+}
+
+.touch-row {
+  display: flex;
+  gap: 12px;
+}
+
+.touch-btn {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  transition: transform 0.1s ease, filter 0.1s ease;
+}
+
+.touch-btn:active,
+.touch-btn.pressed {
+  transform: scale(0.92);
+  filter: brightness(1.3);
+}
+
+#btn-touch-fire {
+  width: 78px;
+  height: 78px;
+  background: radial-gradient(circle at 35% 35%, rgba(255, 77, 136, 0.85), rgba(200, 16, 85, 0.78));
+  border-color: rgba(255, 130, 175, 0.85);
+  box-shadow: 0 0 22px rgba(255, 46, 147, 0.48);
+}
+
+#btn-touch-boost {
+  background: radial-gradient(circle at 35% 35%, rgba(0, 224, 255, 0.82), rgba(20, 82, 214, 0.78));
+  border-color: rgba(120, 242, 255, 0.85);
+}
+
+#btn-touch-roll {
+  background: radial-gradient(circle at 35% 35%, rgba(16, 255, 156, 0.72), rgba(8, 128, 86, 0.78));
+  border-color: rgba(125, 255, 200, 0.85);
+}

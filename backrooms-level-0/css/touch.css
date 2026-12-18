@@ -1,0 +1,127 @@
+/* =========================================================================
+   RESPONSIVE MOBILE TOUCH CONTROLS (SHOWN ONLY ON TOUCH DEVICES)
+   ========================================================================= */
+#mobile-controls {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  display: none;
+}
+
+#joy-zone {
+  position: absolute;
+  left: calc(20px + var(--safe-left));
+  bottom: calc(40px + var(--safe-bottom));
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  background: rgba(20, 19, 12, 0.45);
+  border: 2px solid rgba(230, 215, 140, 0.35);
+  pointer-events: auto;
+  touch-action: none;
+}
+#joy-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  margin-left: -24px;
+  margin-top: -24px;
+  border-radius: 50%;
+  background: rgba(235, 220, 135, 0.55);
+  border: 1px solid rgba(255, 248, 205, 0.85);
+}
+
+#look-zone {
+  position: absolute;
+  right: 0;
+  top: 56px;
+  bottom: 0;
+  width: 60%;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+.mobile-actions {
+  position: absolute;
+  right: calc(16px + var(--safe-right));
+  bottom: calc(24px + var(--safe-bottom));
+  display: grid;
+  grid-template-columns: repeat(2, 72px);
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.mob-btn {
+  height: 52px;
+  border-radius: 8px;
+  background: rgba(18, 17, 11, 0.72);
+  border: 1px solid rgba(230, 215, 135, 0.48);
+  color: #f6eab2;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+.mob-btn.active {
+  background: rgba(220, 200, 95, 0.42);
+  border-color: #fff3a6;
+}
+#mob-pause {
+  position: absolute;
+  top: calc(14px + var(--safe-top));
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 14px;
+  height: auto;
+  pointer-events: auto;
+}
+
+@media (max-width: 640px) {
+  .hud-top-left { top: 14px; left: 16px; }
+  .hud-top-right { top: 14px; right: 16px; }
+  .hud-bottom-left { bottom: 14px; left: 16px; width: 155px; }
+  .hud-bottom-right { bottom: 14px; right: 16px; }
+  .rec-row { font-size: 20px; }
+  .timestamp-text { font-size: 16px; }
+  .objective-box { font-size: 18px; padding: 3px 8px; }
+  .hud-mini-hints { display: none; }
+  .controls-grid { grid-template-columns: 1fr; }
+  .menu-card { padding: 22px 18px; gap: 14px; }
+}
+
+.mob-wide { grid-column: span 2; }
+.mob-btn.usable { background: rgba(220, 200, 95, 0.5); border-color: #fff3a6; box-shadow: 0 0 14px rgba(255, 233, 125, 0.5); }
+.mob-btn { user-select: none; -webkit-user-select: none; }
+#mobile-controls { touch-action: none; }
+#joy-zone { bottom: calc(60px + var(--safe-bottom)); }
+
+/* In touch layouts, keep the HUD out of the thumbs' way */
+body.touch-mode .hud-mini-hints { display: none; }
+body.touch-mode .hud-bottom-right { bottom: calc(210px + var(--safe-bottom)); }
+body.touch-mode .hud-bottom-left { bottom: calc(210px + var(--safe-bottom)); }
+body.touch-mode #minimap { width: 86px; height: 86px; }
+body.touch-mode .lock-hint { display: none; }
+body.touch-mode .captions { bottom: 220px; }
+
+@media (max-width: 640px) {
+  .hud-hint, .tape-mode-badge { display: none; }
+  .timestamp-text { font-size: 13px; }
+  .meter-label { white-space: nowrap; font-size: 11px; }
+  .hud-bottom-left { width: 150px; }
+  #compass { top: 70px; width: 60vw; }
+  .threat { top: 26%; font-size: 12px; letter-spacing: 1px; }
+}
+body.touch-mode #mob-pause { left: auto; right: calc(16px + var(--safe-right)); top: calc(96px + var(--safe-top)); transform: none; }
+.lock-hint { bottom: 100px; }
+@media (max-width: 640px) {
+  #emf-readout { font-size: 13px; }
+  .emf-bars { display: none; }
+  #emf-panel { padding: 4px 8px; }
+  .hud-bottom-left { width: 130px; }
+}
