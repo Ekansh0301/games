@@ -155,8 +155,8 @@ body {
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-.card h2 { margin: 0; font-size: 1.45rem; line-height: 1.2; }
-.card p { margin: 0; color: var(--muted); font-size: .95rem; flex: 1; }
+.card h2 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
+.card p { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.5; flex: 1; }
 
 .chips { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .chips li {
@@ -164,7 +164,7 @@ body {
   border-radius: 6px;
   background: rgba(255, 255, 255, .05);
   color: var(--dim);
-  font-size: .78rem;
+  font-size: .72rem;
 }
 
 .play { margin-top: 8px; font-weight: 700; color: var(--accent); display: inline-flex; gap: 8px; align-items: center; }
@@ -175,7 +175,7 @@ body {
 /* Featured card: image left, text right on wide screens */
 .card--feature { grid-column: 1 / -1; }
 .card--feature h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
-.card--feature p { font-size: 1.02rem; }
+.card--feature p { font-size: .95rem; }
 @media (min-width: 860px) {
   .card--feature { flex-direction: row; }
   .card--feature .shot { flex: 1.35; aspect-ratio: auto; min-height: 340px; }
