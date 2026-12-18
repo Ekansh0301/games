@@ -1,14 +1,13 @@
 # Browser Arcade
 
-Four free browser games. Each is a static ES-module project with no build step and no external dependencies, so everything runs offline once loaded.
+Three free browser games. Each is a static ES-module project with no build step and no external dependencies, so everything runs offline once loaded.
 
 **Play:** https://ekansh0301.github.io/games/
 
 | Game | Genre | Folder |
 |------|-------|--------|
 | Aether Vanguard | 3D space combat | `aether-vanguard/` |
-| The Backrooms: Level 0 | First-person horror | `backrooms-level-0/` |
-| The Backrooms: Descent | First-person horror | `backrooms-descent/` |
+| The Backrooms | First-person horror campaign (4 levels) | `backrooms/` |
 | Penrose Walker | Isometric impossible-geometry puzzle | `penrose-walker/` |
 
 ## Features common to every game

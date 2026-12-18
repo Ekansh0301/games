@@ -172,14 +172,6 @@ body {
 .card:hover .play i,
 .card:focus-visible .play i { transform: translateX(6px); }
 
-/* Four games: featured card, then a row of three on wide screens */
-@media (min-width: 1000px) {
-  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-@media (min-width: 721px) and (max-width: 999px) {
-  .card:last-child:nth-child(even) { grid-column: 1 / -1; width: calc(50% - 12px); justify-self: center; }
-}
-
 /* Featured card: image left, text right on wide screens */
 .card--feature { grid-column: 1 / -1; }
 .card--feature h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
