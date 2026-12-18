@@ -1,4 +1,4 @@
-# Games
+# Browser Arcade
 
 Five free browser games. Each is a static ES-module project with no build step and no external dependencies, so everything runs offline once loaded.
 
@@ -26,6 +26,7 @@ Five free browser games. Each is a static ES-module project with no build step a
 ```
 index.html            hub page
 css/hub.css
+img/                  game thumbnails used by the hub
 shared/vendor/        three.js r128 (used by the 3D games)
 <game>/
   index.html          markup only

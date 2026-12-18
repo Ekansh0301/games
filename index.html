@@ -3,53 +3,93 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Games</title>
-<meta name="description" content="Five free browser games: 3D starfighter combat, two Backrooms horror games and two isometric puzzle games. No install, works offline once loaded.">
-<meta name="theme-color" content="#0b0d12">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d12'/%3E%3Cpath d='M9 22l7-14 7 14h-5l-2-4-2 4z' fill='%236c8cff'/%3E%3C/svg%3E">
+<title>Browser Arcade: five free games to play instantly</title>
+<meta name="description" content="Five free browser games: 3D starfighter combat, two Backrooms horror games and two isometric puzzle games. No install, no sign-in.">
+<meta name="theme-color" content="#070910">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Browser Arcade">
+<meta property="og:description" content="Five free browser games. Starfighter combat, Backrooms horror and mind-bending puzzles. No install.">
+<meta property="og:image" content="https://ekansh0301.github.io/games/img/aether-vanguard.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070910'/%3E%3Cpath d='M9 22l7-14 7 14h-5l-2-4-2 4z' fill='%236c8cff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/hub.css">
 </head>
 <body>
+<div class="stars" aria-hidden="true"></div>
+
 <header class="hero">
-  <h1>Games</h1>
-  <p>Five games that run right in your browser. No install, no sign-in.</p>
+  <p class="eyebrow">Play in your browser</p>
+  <h1>Browser <span>Arcade</span></h1>
+  <p class="lead">Five original games. Starfighters, haunted halls and impossible geometry. Click a game and you are playing in seconds.</p>
+  <ul class="stats" aria-label="At a glance">
+    <li><strong>5</strong> games</li>
+    <li><strong>0</strong> installs</li>
+    <li><strong>Free</strong> to play</li>
+    <li><strong>Touch</strong> and keyboard</li>
+  </ul>
 </header>
 
-<main class="grid" id="grid">
-  <a class="card" href="aether-vanguard/" style="--accent:#4cc9ff">
-    <span class="tag">3D space combat</span>
-    <h2>Aether Vanguard</h2>
-    <p>Pilot a starfighter through endless sectors. Dodge asteroids, chain combos and survive the swarm.</p>
-    <span class="meta">Keyboard &amp; mouse · Touch</span>
+<main class="grid" id="games">
+
+  <a class="card card--feature" href="aether-vanguard/" style="--accent:#4cc9ff">
+    <div class="shot"><img src="img/aether-vanguard.jpg" width="800" height="500" alt="Aether Vanguard: a starfighter flying past a ringed planet" fetchpriority="high"></div>
+    <div class="body">
+      <span class="badge">Featured · 3D space combat</span>
+      <h2>Aether Vanguard</h2>
+      <p>Pilot a twin-engine starfighter through endless sectors of asteroids and enemy drones. Chain combos, barrel-roll through close calls and push your turbo to the limit. Every run ends with your best score on the board.</p>
+      <ul class="chips"><li>Endless sectors</li><li>Combo scoring</li><li>Turbo and barrel roll</li><li>Touch controls</li></ul>
+      <span class="play">Play now <i aria-hidden="true">→</i></span>
+    </div>
   </a>
+
   <a class="card" href="backrooms-level-0/" style="--accent:#e6d35a">
-    <span class="tag">First-person horror</span>
-    <h2>The Backrooms: Level 0</h2>
-    <p>Restore power to the Lobby, read what the lost left behind, and find the exit before it finds you.</p>
-    <span class="meta">Keyboard &amp; mouse · Touch</span>
+    <div class="shot"><img src="img/backrooms-level-0.jpg" width="800" height="500" alt="The Backrooms Level 0: yellow carpeted halls seen through a camcorder overlay" loading="lazy"></div>
+    <div class="body">
+      <span class="badge">First-person horror</span>
+      <h2>The Backrooms: Level 0</h2>
+      <p>Found-footage survival in the endless yellow Lobby. Restore power at five breakers, read the notes left behind and stay out of sight of the entity stalking the halls.</p>
+      <ul class="chips"><li>3 game modes</li><li>EMF scanner</li><li>Lore journal</li></ul>
+      <span class="play">Enter the Lobby <i aria-hidden="true">→</i></span>
+    </div>
   </a>
-  <a class="card" href="backrooms-descent/" style="--accent:#ff6b5a">
-    <span class="tag">First-person horror</span>
-    <h2>The Backrooms: Descent</h2>
-    <p>Four levels, each worse than the last. Gather what you need, stay quiet and keep going down.</p>
-    <span class="meta">Keyboard &amp; mouse · Touch</span>
+
+  <a class="card" href="backrooms-descent/" style="--accent:#5fd6d0">
+    <div class="shot"><img src="img/backrooms-descent.jpg" width="800" height="500" alt="The Backrooms Descent: the flooded white tiles of the Poolrooms" loading="lazy"></div>
+    <div class="body">
+      <span class="badge">Survival horror campaign</span>
+      <h2>The Backrooms: Descent</h2>
+      <p>Four levels, four entities. From the Lobby to the Poolrooms, solve each level's objectives and escape before your sanity gives out.</p>
+      <ul class="chips"><li>4 levels</li><li>Nightmare mode</li><li>Best times saved</li></ul>
+      <span class="play">Begin the descent <i aria-hidden="true">→</i></span>
+    </div>
   </a>
+
   <a class="card" href="penrose-walker/" style="--accent:#b48cff">
-    <span class="tag">Isometric puzzle</span>
-    <h2>Penrose Walker</h2>
-    <p>Rotate the world until impossible paths line up. Campaign, endless and timed rift modes.</p>
-    <span class="meta">Mouse · Touch · Keyboard</span>
+    <div class="shot"><img src="img/penrose-walker.jpg" width="800" height="500" alt="Penrose Walker: a floating staircase that only connects from the right angle" loading="lazy"></div>
+    <div class="body">
+      <span class="badge">Impossible-geometry puzzle</span>
+      <h2>Penrose Walker</h2>
+      <p>Turn the world until the gaps close, then walk across. Paths that cannot exist line up from exactly the right angle. Stars, par scores and a ticking Rift mode.</p>
+      <ul class="chips"><li>Campaign</li><li>Endless</li><li>Timed Rift</li><li>Colour-blind palette</li></ul>
+      <span class="play">Start walking <i aria-hidden="true">→</i></span>
+    </div>
   </a>
+
   <a class="card" href="reality-bender/" style="--accent:#5ae6a6">
-    <span class="tag">Isometric puzzle</span>
-    <h2>Reality Bender</h2>
-    <p>Rotate and flip gravity to bend a 30-level labyrinth. Outwit the Architect, with hints if you get stuck.</p>
-    <span class="meta">Mouse · Touch · Keyboard</span>
+    <div class="shot"><img src="img/reality-bender.jpg" width="800" height="500" alt="Reality Bender: a cloaked figure and glowing blocks in an isometric labyrinth" loading="lazy"></div>
+    <div class="body">
+      <span class="badge">Rotate-the-world puzzle</span>
+      <h2>Reality Bender</h2>
+      <p>Spin the labyrinth, flip gravity and outwit the Architect across 30 hand-tuned chambers. Stuck? The built-in hint shows your next move.</p>
+      <ul class="chips"><li>30 chambers</li><li>Endless Sanctum</li><li>Hints and undo</li></ul>
+      <span class="play">Bend reality <i aria-hidden="true">→</i></span>
+    </div>
   </a>
+
 </main>
 
 <footer>
-  <p>Original fan-made games. Progress and settings are saved in your browser only.</p>
+  <p>Original fan-made games. Progress and settings are saved in your browser only. Best with a desktop keyboard and mouse; the 3D games also have touch controls.</p>
 </footer>
 </body>
 </html>
