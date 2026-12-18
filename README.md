@@ -1,6 +1,6 @@
 # Browser Arcade
 
-Five free browser games. Each is a static ES-module project with no build step and no external dependencies, so everything runs offline once loaded.
+Four free browser games. Each is a static ES-module project with no build step and no external dependencies, so everything runs offline once loaded.
 
 **Play:** https://ekansh0301.github.io/games/
 
@@ -10,7 +10,6 @@ Five free browser games. Each is a static ES-module project with no build step a
 | The Backrooms: Level 0 | First-person horror | `backrooms-level-0/` |
 | The Backrooms: Descent | First-person horror | `backrooms-descent/` |
 | Penrose Walker | Isometric impossible-geometry puzzle | `penrose-walker/` |
-| Reality Bender | Isometric rotate-the-world puzzle | `reality-bender/` |
 
 ## Features common to every game
 
